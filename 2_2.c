@@ -6,8 +6,6 @@ int main(void) {
     // r, v, b, g, y, o
     int counts[6] = {0};
 
-    12 + (4 + 6) + (4 + 6);
-
     int cc;
     char c;
     while ((cc = getchar()) != EOF && (c = (char)cc) != '\n') {

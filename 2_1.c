@@ -9,13 +9,6 @@ int main(void) {
     int cc;
     char c;
     // work of art right here vvvvv
-
-    while ((cc = getchar()) != EOF) {
-        if ((char)cc == '\r') printf("hi\n");
-    }
-
-    return 1;
-
     while ((cc = getchar()) != EOF && (c = (char)cc) != '\n') {
         while (COLORS[++dist % 6] != c);
     }
