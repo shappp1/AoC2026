@@ -27,13 +27,13 @@ int main(void) {
     int count = 0;
     for (int i = 0; i < side_len; ++i) {
         for (int j = 0; j < side_len; ++j) {
-            if (MAP_AT(j, i)) {
-                for (int k = j + 1; k < side_len; ++k) {
-                    int l = i + k - j;
-                    if (l < side_len && MAP_AT(k, i) && MAP_AT(j, l) && MAP_AT(k, l)) {
-                        ++count;
-                    }
-                }
+            if (!MAP_AT(j, i)) continue;
+
+            for (int k = j + 1; k < side_len; ++k) {
+                if (!MAP_AT(k, i)) continue;
+
+                int l = i + k - j;
+                if (l < side_len && MAP_AT(j, l) && MAP_AT(k, l)) ++count;
             }
         }
     }
