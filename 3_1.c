@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include <stdlib.H>
+#include <stdlib.h>
 #include <stdint.h>
 
 #define MAP_AT(x, y) map[(x) + 256 * (y)]
