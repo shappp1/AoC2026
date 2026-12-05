@@ -3,6 +3,7 @@
 #include <stdint.h>
 #include <string.h>
 
+// returns number between 0-9999
 int solve(int start, const char *button) {
     int result = start;
 
@@ -73,7 +74,7 @@ int main(void) {
     len = 0;
 
     char *button = strtok(in_buffer, " ");
-    while (button != NULL) {
+    while (button != NULL && len < 32) {
         buttons[len++] = button;
         button = strtok(NULL, " ");
     }
